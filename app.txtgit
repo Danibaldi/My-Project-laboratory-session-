@@ -1,0 +1,2 @@
+"hello"  add app.txtgit commit -m "Add app.txt"
+"new feature"  commit -am "Work on feature"
